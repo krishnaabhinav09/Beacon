@@ -1,0 +1,2 @@
+# Beacon
+Ai Trading Agent
